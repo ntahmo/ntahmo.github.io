@@ -4,29 +4,69 @@ description: "Epidemiologist and doctoral researcher working across real-world e
 ---
 
 ```{=html}
-<div class="site-shell">
-  <section class="hero">
-    <div class="hero-copy">
-      <p class="eyebrow">Epidemiologist &amp; researcher</p>
-      <h1>Nancy Tahmo<span class="degree">, MPH</span></h1>
-      <p class="hero-statement">Real-world evidence, quantitative methods and public health.</p>
-      <p class="hero-description">I work with health data, epidemiologic methods and computational tools to answer questions that matter to health programs and the communities they serve.</p>
-      <p class="affiliation">PhD candidate, University of Toronto<br>MAP Centre for Urban Health Solutions, Unity Health Toronto</p>
-      <div class="button-row">
-        <a class="button button-primary" href="research.html">Explore my research</a>
-        <a class="button button-secondary" href="projects.html">View selected projects</a>
+<div class="site-shell home-page">
+  <section class="cover" aria-labelledby="cover-name">
+    <div class="cover-main">
+      <p class="cover-kicker">Epidemiologist &amp; researcher</p>
+      <h1 id="cover-name">Nancy<br>Tahmo<span class="cover-degree">MPH</span></h1>
+      <div class="cover-bottom">
+        <p class="cover-statement">Real-world evidence<br>Quantitative methods<br>Public health</p>
+        <p class="cover-description">I work with health data, epidemiologic methods and computational tools to answer questions that matter to health programs and the communities they serve.</p>
+      </div>
+      <div class="cover-links">
+        <a href="research.html">Explore my research <span aria-hidden="true">→</span></a>
+        <a href="projects.html">Selected projects <span aria-hidden="true">→</span></a>
       </div>
     </div>
-    <figure class="hero-portrait">
-      <img src="assets/portrait.jpg" alt="Portrait of Nancy Tahmo" width="460" height="460">
-    </figure>
+    <div class="cover-side">
+      <figure class="cover-portrait">
+        <img src="assets/portrait.jpg" alt="Portrait of Nancy Tahmo" width="460" height="460">
+      </figure>
+      <div class="cover-affiliation">
+        <p>PhD candidate<br><strong>University of Toronto</strong></p>
+        <p>MAP Centre for Urban Health Solutions<br>Unity Health Toronto</p>
+      </div>
+    </div>
   </section>
 
-  <section class="section section-lined" aria-labelledby="expertise-title">
-    <div class="section-heading">
-      <h2 id="expertise-title">Areas of work</h2>
+  <section class="section home-work" aria-labelledby="featured-title">
+    <div class="editorial-heading">
+      <h2 id="featured-title">Selected work</h2>
+      <a class="text-link" href="projects.html">All projects <span aria-hidden="true">→</span></a>
     </div>
-    <div class="expertise-grid">
+    <article class="feature-lead">
+      <div class="feature-story">
+        <p class="eyebrow">Journal of Clinical Epidemiology — 2026</p>
+        <h3>Human-in-the-loop<br class="desktop-only"> machine learning</h3>
+        <p>Making evidence synthesis more efficient without replacing human judgment. A screening workflow developed with community engagement and tested on a large scoping review.</p>
+        <div class="inline-links">
+          <a href="projects.html#evidence-synthesis">Explore the project →</a>
+          <a href="https://doi.org/10.1016/j.jclinepi.2026.112541">Read the paper →</a>
+        </div>
+      </div>
+      <div class="feature-stats" role="img" aria-label="Reported workload reduction: 48.3 percent for title and abstract screening, 81.3 percent for full-text screening.">
+        <p class="stats-title">Manual screening workload reduction</p>
+        <div class="stat"><strong>48.3<span>%</span></strong><div class="stat-label">Title &amp; abstract<div class="stat-track"><div style="width:48.3%"></div></div></div></div>
+        <div class="stat"><strong>81.3<span>%</span></strong><div class="stat-label">Full text<div class="stat-track"><div style="width:81.3%"></div></div></div></div>
+      </div>
+    </article>
+    <article class="feature-secondary">
+      <figure class="feature-figure">
+        <a href="assets/bayesian-risks.webp" aria-label="Open the synthetic risk ratio figure at full size"><img src="assets/bayesian-risks.webp" alt="Forest plot of simulated risk ratios across one- and two-year Bayesian models"></a>
+        <figcaption>Synthetic demonstration — not empirical study results.</figcaption>
+      </figure>
+      <div class="feature-story">
+        <p class="eyebrow">Longitudinal causal inference</p>
+        <h3>Bayesian analysis of time-varying exposures</h3>
+        <p>Marginal structural models, observation weighting and sensitivity analysis. A public, reproducible workflow using synthetic records.</p>
+        <a class="text-link" href="projects.html#bayesian-causal-inference">Explore the project →</a>
+      </div>
+    </article>
+  </section>
+
+  <section class="section practice-section" aria-labelledby="expertise-title">
+    <h2 id="expertise-title">Areas of work</h2>
+    <div class="practice-list">
       <article>
         <h3>Epidemiology &amp; real-world evidence</h3>
         <p>Longitudinal program data, causal inference, evidence synthesis and evaluation of health interventions.</p>
@@ -42,54 +82,25 @@ description: "Epidemiologist and doctoral researcher working across real-world e
     </div>
   </section>
 
-  <section class="section" aria-labelledby="featured-title">
-    <div class="section-heading heading-row">
-      <div><h2 id="featured-title">Selected work</h2></div>
-      <a class="text-link" href="projects.html">All projects <span aria-hidden="true">→</span></a>
-    </div>
-    <div class="featured-grid">
-      <article class="featured-card">
-        <div class="metric-preview" role="img" aria-label="Reported screening workload reductions: 48.3 percent for title and abstract screening and 81.3 percent for full text screening.">
-          <p class="preview-caption">Published screening workflow</p>
-          <div class="metric-line"><span>Title and abstract</span><strong>48.3%</strong></div>
-          <div class="bar-track"><div class="bar-fill" style="width:48.3%"></div></div>
-          <div class="metric-line"><span>Full text</span><strong>81.3%</strong></div>
-          <div class="bar-track"><div class="bar-fill bar-fill-accent" style="width:81.3%"></div></div>
-          <p class="metric-caption">Manual screening workload reduction</p>
-        </div>
-        <div class="card-body">
-          <p class="eyebrow">Published research — 2026</p>
-          <h3>Human-in-the-loop machine learning for evidence synthesis</h3>
-          <p>A collaborative screening methodology that reduces manual review workload while retaining human judgment.</p>
-          <a class="text-link" href="projects.html#evidence-synthesis">Project details <span aria-hidden="true">→</span></a>
-        </div>
-      </article>
-      <article class="featured-card">
-        <div class="plot-preview"><a class="figure-link" href="assets/bayesian-risks.webp" aria-label="Open the synthetic risk ratio figure at full size"><img src="assets/bayesian-risks.webp" alt="Forest plot of simulated risk ratios across one- and two-year Bayesian models"></a></div>
-        <div class="card-body">
-          <p class="eyebrow">Synthetic research demonstration</p>
-          <h3>Bayesian causal inference with longitudinal health data</h3>
-          <p>Marginal structural models, observation weighting and sensitivity analysis for time-varying exposures.</p>
-          <a class="text-link" href="projects.html#bayesian-causal-inference">Project details <span aria-hidden="true">→</span></a>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <section class="section callout-band">
-    <div>
-      <h2>Community participation in quantitative research</h2>
+  <section class="community-feature" aria-labelledby="community-title">
+    <div class="community-story">
+      <p class="eyebrow">HEKA community-academic partnership — Kenya</p>
+      <h2 id="community-title">Community participation in quantitative research</h2>
       <p>My doctoral research is shaped by a community-academic partnership in Kenya, where we work together to make data and modeling more useful to HIV prevention programs.</p>
-      <a class="text-link light-link" href="research.html#community-partnership">Learn about the partnership <span aria-hidden="true">→</span></a>
+      <a class="text-link" href="research.html#community-partnership">Learn about the partnership →</a>
     </div>
-    <div class="band-note"><span>Read more</span><a href="https://epic.utoronto.ca/rethink-rebuild-and-rise-nancy-tahmo-on-making-hiv-research-more-community-led/">World AIDS Day interview with EPIC</a></div>
+    <div class="community-reading">
+      <p class="eyebrow">World AIDS Day — EPIC</p>
+      <a href="https://epic.utoronto.ca/rethink-rebuild-and-rise-nancy-tahmo-on-making-hiv-research-more-community-led/">Rethink, rebuild, and rise: making HIV research more community-led <span aria-hidden="true">→</span></a>
+    </div>
   </section>
 
   <section class="connect-section">
-    <div><h2>Let's connect.</h2><p>Research collaborations, evidence generation and applied public health.</p></div>
-    <div class="button-row">
-      <a class="button button-primary" href="https://www.linkedin.com/in/nancytahmo/">LinkedIn</a>
-      <a class="button button-secondary" href="https://github.com/ntahmo">GitHub</a>
+    <h2>Let's connect.</h2>
+    <div class="inline-links">
+      <a href="https://www.linkedin.com/in/nancytahmo/">LinkedIn →</a>
+      <a href="https://github.com/ntahmo">GitHub →</a>
+      <a href="https://orcid.org/0000-0003-2745-745X">ORCID →</a>
     </div>
   </section>
 </div>
