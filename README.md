@@ -1,4 +1,4 @@
-# Nancy Tahmo — research portfolio
+# Nancy Tahmo - research portfolio
 
 A Quarto website with five focused pages: Home, Research, Projects, Publications, and About.
 
