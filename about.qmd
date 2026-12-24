@@ -1,0 +1,54 @@
+---
+title: "About"
+description: "Nancy Tahmo's professional background, education, methods and tools."
+---
+
+```{=html}
+<div class="site-shell inner-page">
+  <header class="page-intro">
+    <p class="eyebrow">About</p>
+    <h1>A background in research and public health practice.</h1>
+  </header>
+  <section class="about-intro section-lined">
+    <figure class="about-portrait"><img src="assets/portrait.jpg" alt="Nancy Tahmo"></figure>
+    <div class="reading-copy">
+      <p>I'm an epidemiologist and PhD candidate at the University of Toronto, with experience in applied research and public health across Africa and North America.</p>
+      <p>My training began in biochemistry in Cameroon, followed by a Master of Public Health in epidemiology at the University of Nebraska Medical Center. Working in infectious disease surveillance, research and program implementation has shaped how I think about the gap between generating evidence and being able to use it.</p>
+      <p>Today, I combine epidemiologic methods, mathematical modeling and applied data science with a commitment to collaborative research. I am interested in work that connects quantitative evidence to decisions about prevention, implementation and equitable healthcare delivery.</p>
+      <div class="button-row"><a class="button button-primary" href="https://www.linkedin.com/in/nancytahmo/">LinkedIn profile</a><a class="button button-secondary" href="https://github.com/ntahmo">GitHub</a></div>
+    </div>
+  </section>
+
+  <section class="section section-lined">
+    <div class="section-heading"><h2>Selected experience</h2></div>
+    <div class="research-list compact-list">
+      <article class="research-item"><div class="research-label">Toronto, Canada</div><div><h3>Doctoral researcher &amp; research data analyst</h3><p>University of Toronto and St. Michael's Hospital, Unity Health Toronto</p><p>Longitudinal epidemiologic research, applied methods, health services data and collaborative HIV modeling.</p></div></article>
+      <article class="research-item"><div class="research-label">Nebraska, USA</div><div><h3>Disease surveillance specialist</h3><p>Sarpy/Cass Health Department</p><p>HIV and STI surveillance, disease investigation and prevention program coordination.</p></div></article>
+      <article class="research-item"><div class="research-label">Nebraska, USA</div><div><h3>Global health and community health research</h3><p>University of Nebraska Medical Center</p><p>Infectious disease preparedness, surveillance, evidence synthesis and community health promotion research.</p></div></article>
+    </div>
+  </section>
+
+  <section class="section section-lined">
+    <div class="section-heading"><h2>Education &amp; training</h2></div>
+    <div class="education-list">
+      <div><strong>PhD candidate, Public Health Sciences (Epidemiology)</strong><span>University of Toronto — with emphasis in AI and Data Science</span></div>
+      <div><strong>Master of Public Health, Epidemiology</strong><span>University of Nebraska Medical Center — 2022</span></div>
+      <div><strong>BSc, Biochemistry</strong><span>University of Bamenda — 2018</span></div>
+      <div><strong>Data Sciences Institute Certificate</strong><span>University of Toronto — 2026</span></div>
+    </div>
+    <p class="recognition">Selected recognition: Fulbright alum, MAP Community Partnership Award and Excellence in Research Impact Trainee Award.</p>
+  </section>
+
+  <section class="section section-lined">
+    <div class="section-heading"><h2>Methods &amp; tools</h2><p>Tools I use in research, coursework and applied projects.</p></div>
+    <div class="tool-grid">
+      <article><h3>Epidemiologic &amp; statistical methods</h3><p>Longitudinal analysis, causal inference, Bayesian methods, evidence synthesis, mathematical modeling, uncertainty quantification</p></article>
+      <article><h3>Data management &amp; analysis</h3><p>R, Python, SQL, JAGS, SAS, SPSS, Git</p></article>
+      <article><h3>Applied AI</h3><p>Machine learning, natural language processing, LangGraph, LangChain, retrieval-augmented generation, APIs and MCP</p></article>
+      <article><h3>Visualization &amp; applications</h3><p>ggplot2, Matplotlib, Tableau, ArcGIS, R Shiny, Gradio</p></article>
+      <article><h3>Survey &amp; data collection</h3><p>REDCap, Qualtrics, Google Forms, Microsoft Forms, Tally</p></article>
+      <article><h3>Languages</h3><p>English and French</p></article>
+    </div>
+  </section>
+</div>
+```

@@ -1,0 +1,77 @@
+---
+title: "Research"
+description: "Epidemiology, evidence synthesis, community-participatory HIV transmission modeling and real-world health data."
+---
+
+```{=html}
+<div class="site-shell inner-page">
+  <header class="page-intro">
+    <p class="eyebrow">Research</p>
+    <h1>Evidence that informs health decisions.</h1>
+    <p class="page-lead">I am interested in how real-world health data and emerging methods can inform disease prevention, health programs and the delivery of care.</p>
+  </header>
+
+  <section class="section section-lined">
+    <div class="section-heading"><h2>Doctoral research</h2><p>University of Toronto — MAP Centre for Urban Health Solutions</p><p><a href="https://mishra-lab.ca/nancy-tahmo/">Mishra Lab profile</a></p></div>
+    <p class="reading-copy">My PhD examines how sexual networks can be represented in HIV prevention research in Kenya and how communities affected by research decisions can participate in developing the evidence and models that guide those decisions.</p>
+    <div class="research-list">
+      <article class="research-item">
+        <div class="research-label">Evidence synthesis</div>
+        <div>
+          <h3>Who participates in infectious disease modeling?</h3>
+          <p>I led a scoping review of knowledge user participation in infectious disease transmission models and co-developed a machine learning screening workflow to make evidence synthesis more efficient.</p>
+          <div class="inline-links"><a href="https://doi.org/10.1136/bmjopen-2024-098196">Review protocol</a><a href="https://doi.org/10.21203/rs.3.rs-10593143/v1">Scoping review preprint</a><a href="https://doi.org/10.1016/j.jclinepi.2026.112541">Published screening methods</a><a href="projects.html#evidence-synthesis">Code &amp; project</a></div>
+        </div>
+      </article>
+      <article class="research-item">
+        <div class="research-label">Longitudinal causal inference</div>
+        <div>
+          <h3>Sexual networks and HIV risk</h3>
+          <p>I work with harmonized longitudinal program data to examine risk differences by how partners are met, using Bayesian marginal structural models to address time-varying exposures, confounding and observation processes.</p>
+          <p class="small-note">The accompanying public project uses simulated records; it does not disclose study data or unpublished estimates.</p>
+          <div class="inline-links"><a href="projects.html#bayesian-causal-inference">Synthetic methods demonstration</a></div>
+        </div>
+      </article>
+      <article class="research-item">
+        <div class="research-label">Transmission modeling</div>
+        <div>
+          <h3>Network-informed prevention strategies</h3>
+          <p>My ongoing work develops mathematical models to explore how network characteristics might change the impact of HIV prevention strategies. The goal is to understand the conditions under which different ways of prioritizing prevention resources could be effective.</p>
+          <p class="small-note">Research in progress.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section section-lined" id="community-partnership">
+    <div class="section-heading"><h2>Research with community partners</h2></div>
+    <div class="split-content">
+      <div>
+        <p>Through the HEKA community-academic partnership in Kenya, I collaborate with community-based organizations and academic colleagues to support shared research decisions, interpretation of program data and the co-development of HIV transmission models.</p>
+        <p>My contributions include developing co-learning resources, facilitating collaborative workshops, supporting data analysis and building interactive R Shiny exercises to explore model assumptions.</p>
+      </div>
+      <div class="side-note" role="complementary">
+        <h3>Further reading</h3>
+        <a class="resource-link" href="https://doi.org/10.36368/jcsh.v2i1.1151">From community as data providers to data users<small>Journal of Community Systems for Health — 2025</small></a>
+        <a class="resource-link" href="https://epic.utoronto.ca/rethink-rebuild-and-rise-nancy-tahmo-on-making-hiv-research-more-community-led/">Rethink, rebuild, and rise <small>EPIC — World AIDS Day interview</small></a>
+        <a class="resource-link" href="https://www.openaccessgovernment.org/article/a-transdisciplinary-take-on-community-participatory-hiv-modeling/214154/">A transdisciplinary take on community-participatory HIV modeling <small>Open Access Government</small></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-lined">
+    <div class="section-heading"><h2>Beyond my thesis</h2></div>
+    <div class="two-col">
+      <article>
+        <h3>Health services and infection prevention</h3>
+        <p>At St. Michael's Hospital, I contribute to data harmonization, quality assessment and evaluation of infection prevention interventions, working across clinical and health system research teams.</p>
+      </article>
+      <article>
+        <h3>Global health security and surveillance</h3>
+        <p>My earlier research addressed concurrent infectious disease outbreaks in Nigeria and emerging zoonotic threats in Cameroon, alongside public health surveillance and program implementation in Nebraska.</p>
+        <a class="text-link" href="publications.html">Selected publications →</a>
+      </article>
+    </div>
+  </section>
+</div>
+```

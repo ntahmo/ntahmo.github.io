@@ -1,0 +1,96 @@
+---
+title: "Home"
+description: "Epidemiologist and doctoral researcher working across real-world evidence, applied data science and community-engaged health research."
+---
+
+```{=html}
+<div class="site-shell">
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">Epidemiologist &amp; researcher</p>
+      <h1>Nancy Tahmo<span class="degree">, MPH</span></h1>
+      <p class="hero-statement">Real-world evidence, quantitative methods and public health.</p>
+      <p class="hero-description">I work with health data, epidemiologic methods and computational tools to answer questions that matter to health programs and the communities they serve.</p>
+      <p class="affiliation">PhD candidate, University of Toronto<br>MAP Centre for Urban Health Solutions, Unity Health Toronto</p>
+      <div class="button-row">
+        <a class="button button-primary" href="research.html">Explore my research</a>
+        <a class="button button-secondary" href="projects.html">View selected projects</a>
+      </div>
+    </div>
+    <figure class="hero-portrait">
+      <img src="assets/portrait.jpg" alt="Portrait of Nancy Tahmo" width="460" height="460">
+    </figure>
+  </section>
+
+  <section class="section section-lined" aria-labelledby="expertise-title">
+    <div class="section-heading">
+      <h2 id="expertise-title">Areas of work</h2>
+    </div>
+    <div class="expertise-grid">
+      <article>
+        <h3>Epidemiology &amp; real-world evidence</h3>
+        <p>Longitudinal program data, causal inference, evidence synthesis and evaluation of health interventions.</p>
+      </article>
+      <article>
+        <h3>Applied data science</h3>
+        <p>Machine learning, reproducible analytical workflows and evidence-aware AI for research and public health.</p>
+      </article>
+      <article>
+        <h3>Mathematical modeling &amp; participation</h3>
+        <p>Infectious disease transmission, prevention scenarios and collaborative research with community partners.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="featured-title">
+    <div class="section-heading heading-row">
+      <div><h2 id="featured-title">Selected work</h2></div>
+      <a class="text-link" href="projects.html">All projects <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="featured-grid">
+      <article class="featured-card">
+        <div class="metric-preview" role="img" aria-label="Reported screening workload reductions: 48.3 percent for title and abstract screening and 81.3 percent for full text screening.">
+          <p class="preview-caption">Published screening workflow</p>
+          <div class="metric-line"><span>Title and abstract</span><strong>48.3%</strong></div>
+          <div class="bar-track"><div class="bar-fill" style="width:48.3%"></div></div>
+          <div class="metric-line"><span>Full text</span><strong>81.3%</strong></div>
+          <div class="bar-track"><div class="bar-fill bar-fill-accent" style="width:81.3%"></div></div>
+          <p class="metric-caption">Manual screening workload reduction</p>
+        </div>
+        <div class="card-body">
+          <p class="eyebrow">Published research — 2026</p>
+          <h3>Human-in-the-loop machine learning for evidence synthesis</h3>
+          <p>A collaborative screening methodology that reduces manual review workload while retaining human judgment.</p>
+          <a class="text-link" href="projects.html#evidence-synthesis">Project details <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+      <article class="featured-card">
+        <div class="plot-preview"><a class="figure-link" href="assets/bayesian-risks.webp" aria-label="Open the synthetic risk ratio figure at full size"><img src="assets/bayesian-risks.webp" alt="Forest plot of simulated risk ratios across one- and two-year Bayesian models"></a></div>
+        <div class="card-body">
+          <p class="eyebrow">Synthetic research demonstration</p>
+          <h3>Bayesian causal inference with longitudinal health data</h3>
+          <p>Marginal structural models, observation weighting and sensitivity analysis for time-varying exposures.</p>
+          <a class="text-link" href="projects.html#bayesian-causal-inference">Project details <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section callout-band">
+    <div>
+      <h2>Community participation in quantitative research</h2>
+      <p>My doctoral research is shaped by a community-academic partnership in Kenya, where we work together to make data and modeling more useful to HIV prevention programs.</p>
+      <a class="text-link light-link" href="research.html#community-partnership">Learn about the partnership <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="band-note"><span>Read more</span><a href="https://epic.utoronto.ca/rethink-rebuild-and-rise-nancy-tahmo-on-making-hiv-research-more-community-led/">World AIDS Day interview with EPIC</a></div>
+  </section>
+
+  <section class="connect-section">
+    <div><h2>Let's connect.</h2><p>Research collaborations, evidence generation and applied public health.</p></div>
+    <div class="button-row">
+      <a class="button button-primary" href="https://www.linkedin.com/in/nancytahmo/">LinkedIn</a>
+      <a class="button button-secondary" href="https://github.com/ntahmo">GitHub</a>
+    </div>
+  </section>
+</div>
+```

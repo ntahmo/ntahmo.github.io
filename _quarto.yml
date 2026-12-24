@@ -1,0 +1,53 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - assets/**
+    - .nojekyll
+  render:
+    - index.qmd
+    - research.qmd
+    - projects.qmd
+    - publications.qmd
+    - about.qmd
+
+website:
+  title: "Nancy Tahmo"
+  site-url: "https://ntahmo.github.io"
+  description: "Nancy Tahmo, MPH — epidemiology, real-world evidence and applied data science."
+  search: false
+  navbar:
+    title: "Nancy Tahmo"
+    left:
+      - href: index.qmd
+        text: Home
+    right:
+      - href: research.qmd
+        text: Research
+      - href: projects.qmd
+        text: Projects
+      - href: publications.qmd
+        text: Publications
+      - href: about.qmd
+        text: About
+  page-footer:
+    left: "Nancy Tahmo, MPH"
+    right:
+      - text: LinkedIn
+        href: https://www.linkedin.com/in/nancytahmo/
+      - text: GitHub
+        href: https://github.com/ntahmo
+      - text: ORCID
+        href: https://orcid.org/0000-0003-2745-745X
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    page-layout: custom
+    smooth-scroll: true
+    link-external-newwindow: true
+
+execute:
+  enabled: false

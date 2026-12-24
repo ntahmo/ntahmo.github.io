@@ -1,0 +1,104 @@
+---
+title: "Projects"
+description: "Selected projects demonstrating applied data science, causal inference, evidence synthesis, generative AI and data visualization."
+---
+
+```{=html}
+<div class="site-shell inner-page">
+  <header class="page-intro">
+    <p class="eyebrow">Projects</p>
+    <h1>Selected projects.</h1>
+    <p class="page-lead">A selection of research workflows, educational projects and prototypes in R and Python. Each repository includes source code and guidance for reproducing or adapting the work.</p>
+  </header>
+
+  <section class="project-detail section-lined" id="evidence-synthesis">
+    <div class="project-copy">
+      <p class="eyebrow">Published research</p>
+      <h2>Human-in-the-loop machine learning for evidence synthesis</h2>
+      <p>Co-developed a workflow integrating community engagement and human judgment with machine learning to reduce the manual screening workload of a large evidence review.</p>
+      <p class="method-line"><strong>Methods:</strong> random forest, ridge logistic regression, natural language processing, TF-IDF, held-out testing and bootstrap evaluation.</p>
+      <div class="button-row">
+        <a class="button button-primary" href="https://github.com/ntahmo/machine-assisted-screening-scoping-review">View repository</a>
+        <a class="button button-secondary" href="https://doi.org/10.1016/j.jclinepi.2026.112541">Read publication</a>
+      </div>
+    </div>
+    <div class="project-media">
+      <div class="metric-preview project-metrics" role="img" aria-label="48.3 percent title and abstract and 81.3 percent full text workload reduction">
+        <p class="preview-caption">Screening workload reduction</p>
+        <div class="metric-line"><span>Title and abstract</span><strong>48.3%</strong></div>
+        <div class="bar-track"><div class="bar-fill" style="width:48.3%"></div></div>
+        <div class="metric-line"><span>Full text</span><strong>81.3%</strong></div>
+        <div class="bar-track"><div class="bar-fill bar-fill-accent" style="width:81.3%"></div></div>
+        <p class="metric-caption">Journal of Clinical Epidemiology, 2026</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="project-detail section-lined" id="bayesian-causal-inference">
+    <div class="project-copy">
+      <p class="eyebrow">Synthetic research demonstration</p>
+      <h2>Bayesian causal inference</h2>
+      <p>A readable longitudinal marginal structural modeling workflow for estimating risk contrasts under sustained exposure patterns. The project starts with fictional model-ready data and produces diagnostics, risk estimates and sensitivity analyses.</p>
+      <p class="method-line"><strong>Methods:</strong> Bayesian logistic modeling, stabilized inverse-probability weights, pooled logistic outcome models, participant-level Bayesian bootstrap and quantitative bias analysis.</p>
+      <p class="small-note">No confidential study data or empirical HIV risk estimates are included.</p>
+      <div class="button-row"><a class="button button-primary" href="https://github.com/ntahmo/bayesian-causal-inference">View repository</a></div>
+    </div>
+    <figure class="project-media figure-card">
+      <a class="figure-link" href="assets/bayesian-balance.webp" aria-label="Open figure at full size"><img src="assets/bayesian-balance.webp" alt="Synthetic example showing improved baseline covariate balance after weighting"></a>
+      <figcaption>Covariate balance before and after weighting (synthetic data).</figcaption>
+    </figure>
+  </section>
+
+  <section class="project-detail section-lined" id="humanitarian-ai">
+    <div class="project-copy">
+      <p class="eyebrow">Applied AI prototype</p>
+      <h2>Humanitarian Evidence Assistant</h2>
+      <p>Originally developed through the University of Toronto Data Sciences Institute, this conversational assistant retrieves structured humanitarian needs and disaster data, with source-level traceability to help users verify answers.</p>
+      <p class="method-line"><strong>Methods:</strong> Python, Gradio, LangGraph, retrieval-augmented generation, structured data filters and modular language model providers.</p>
+      <p class="small-note">Runs locally with Ollama or with a configured external model. The website does not host the chatbot.</p>
+      <div class="button-row"><a class="button button-primary" href="https://github.com/ntahmo/humanitarian-ai-assistant">View repository</a></div>
+    </div>
+    <div class="project-media evidence-demo">
+      <p class="preview-caption">Recorded retrieval example</p>
+      <div class="demo-question">What does the 2025 JIAF PiN table report for food security and health in Port-au-Prince, Haiti?</div>
+      <details>
+        <summary>Show retrieved evidence</summary>
+        <div class="demo-answer">
+          <dl><div><dt>Food security</dt><dd>461,032</dd></div><div><dt>Health</dt><dd>364,055</dd></div></dl>
+          <p>Sectoral people-in-need counts, not additive. Source: 2025 Haiti JIAF workbook, PiN sheet, row 3; Port-au-Prince, Ouest.</p>
+          <a href="https://data.humdata.org/dataset/hti-jiaf-humanitarian-needs-pin-and-severity">View source dataset</a>
+        </div>
+      </details>
+      <p class="small-note">Recorded source retrieval from the local prototype; not a live chatbot or current operational assessment.</p>
+    </div>
+  </section>
+
+  <section class="project-detail section-lined" id="machine-learning">
+    <div class="project-copy">
+      <p class="eyebrow">Course projects</p>
+      <h2>Applied machine learning in R and Python</h2>
+      <p>Projects spanning classification, prediction, unsupervised learning and uncertainty quantification, developed through graduate coursework and Data Sciences Institute training.</p>
+      <p class="method-line"><strong>Examples:</strong> heart disease classification, protein expression clustering, wine classification and fuel efficiency prediction.</p>
+      <div class="button-row"><a class="button button-primary" href="https://github.com/ntahmo/machine-learning">View repository</a></div>
+    </div>
+    <figure class="project-media figure-card">
+      <a class="figure-link" href="assets/ml-cross-validation.png" aria-label="Open figure at full size"><img src="assets/ml-cross-validation.png" alt="Cross-validation chart from the wine classification project"></a>
+      <figcaption>Cross-validation in the Python classification workflow.</figcaption>
+    </figure>
+  </section>
+
+  <section class="project-detail section-lined" id="data-visualization">
+    <div class="project-copy">
+      <p class="eyebrow">Data visualization</p>
+      <h2>Exploring Toronto light rail transit delays</h2>
+      <p>Using public TTC data, this project explores recorded delays on the Finch West line in December 2025, comparing time of day and weekday versus weekend patterns.</p>
+      <p class="method-line"><strong>Tools:</strong> R, Python, ggplot2, Matplotlib and reproducible data preparation.</p>
+      <div class="button-row"><a class="button button-primary" href="https://github.com/ntahmo/data-visualization">View repository</a></div>
+    </div>
+    <figure class="project-media figure-card">
+      <a class="figure-link" href="assets/ttc-hourly-delays.png" aria-label="Open figure at full size"><img src="assets/ttc-hourly-delays.png" alt="Two line charts of hourly mean recorded light rail delays on weekdays and weekends"></a>
+      <figcaption>Hourly delay patterns in the Python analysis.</figcaption>
+    </figure>
+  </section>
+</div>
+```
